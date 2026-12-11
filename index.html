@@ -183,11 +183,10 @@
     frame.style.height=Math.max(d.documentElement.scrollHeight,d.body.scrollHeight)+'px';
   }
 
-  document.querySelectorAll('[data-theme-set]').forEach(function(b){ b.addEventListener('click',function(){ applyTheme(b.dataset.themeSet); try{localStorage.setItem('nave-theme',b.dataset.themeSet)}catch(e){} }); });
+  document.querySelectorAll('[data-theme-set]').forEach(function(b){ b.addEventListener('click',function(){ applyTheme(b.dataset.themeSet); }); });
   document.querySelectorAll('[data-device]').forEach(function(b){ b.addEventListener('click',function(){ applyDevice(b.dataset.device); }); });
 
-  var start='light';
-  try{ start=localStorage.getItem('nave-theme') || (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'); }catch(e){}
+  var start='light'; /* claro é sempre o estado inicial */
 
   frame.addEventListener('load',function(){
     applyTheme(root.getAttribute('data-theme'));
