@@ -1,6 +1,8 @@
-# NAVE — THE OGs. / 2026
+# NAVE / THE OGs. / 2026
 
 E-mail comemorativo de fim de ano para a tripulação da NAVE: **Founding Generation, Class of 2026**.
+
+**OG** é abreviação de *Original Gangster*, gíria para quem estava lá desde o começo. O e-mail traz esse verbete logo abaixo do hero.
 
 ![Prévia desktop](previews/previa-desktop-claro.png)
 
