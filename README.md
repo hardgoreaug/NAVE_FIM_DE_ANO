@@ -23,6 +23,10 @@ Para ver localmente, sirva a pasta (`python3 -m http.server`) em vez de abrir o 
 
 ## Disparo
 
+**Atalho:** `email/nave-the-ogs-2026-envio.html` já vem com as imagens apontando para URLs absolutas deste repositório (raw.githubusercontent.com). Para colar no Gmail: abra esse arquivo no navegador, selecione tudo (Ctrl/Cmd+A), copie e cole na janela de escrever. Não cole o código.
+
+Para disparar por uma ferramenta de envio:
+
 1. Suba `email/images/` para um CDN com HTTPS, ou para a biblioteca de arquivos da ferramenta de envio. Se o Pages estiver ativo, as próprias URLs dele servem: `https://hardgoreaug.github.io/NAVE_FIM_DE_ANO/email/images/...`.
 2. Em `email/nave-the-ogs-2026.html`, troque `images/` pela URL absoluta com um localizar-e-substituir (são 9 ocorrências).
 3. Teste em Gmail, Apple Mail e Outlook (ou no Litmus / Email on Acid) antes de enviar.
